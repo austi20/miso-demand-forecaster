@@ -13,7 +13,7 @@ Both are far better than the naive guess of "same hour last week," which missed 
 ## Live status
 
 <!-- status:start -->
-**Drift warning.** Last scored day 2026-12-20. 14 day MAPE: LightGBM 6.07%, EIA 2.83%. Backtest LightGBM was 3.05%. 67 of 81 scored days were forecast live, the rest replayed. The limit is 4.57%.
+**Drift warning.** Last scored day 2026-12-21. 14 day MAPE: LightGBM 5.89%, EIA 2.78%. Backtest LightGBM was 3.05%. 68 of 82 scored days were forecast live, the rest replayed. The limit is 4.57%.
 <!-- status:end -->
 
 ## What I expected and did not get
